@@ -6,7 +6,7 @@ The [releases](https://github.com/jonny-novikov/mercuryos-distr/releases) of thi
 |---|---|---|
 | **MercuryOS Core** | The engine without a window, on V8, with its drivers: for scripts, for agents over MCP, DevTools protocol, WebDriver, and a library for C. Tests, scripts and agents on a computer without a screen or a graphics card | [2026.12.26](https://github.com/jonny-novikov/mercuryos-distr/releases/tag/2026.12.26), Linux x86-64 and Mac with Apple Silicon |
 | **MX Browser** for a Mac | The browser for people and their agents | [2026.12.26](https://github.com/jonny-novikov/mercuryos-distr/releases/tag/2026.12.26), Apple Silicon |
-| **MX Browser** for Linux | MercuryOS's Chromium with its headless shell and chromedriver, also in the place of a computer's own Chromium | `156.0.8078.159-1`: the version is fixed, and its build is running |
+| **MX Browser** for Linux | MercuryOS's Chromium with its headless shell and chromedriver, also in the place of a computer's own Chromium | [156.0.8078.159-1](https://github.com/jonny-novikov/mercuryos-distr/releases/tag/mx-browser-156.0.8078.159-1), x64 |
 
 ## In a cloud session or a container
 
@@ -20,7 +20,7 @@ export PATH="$PWD/mercuryos-$V-linux-x64/bin:$PATH"
 mercuryos check
 ```
 
-MX Browser in the place of the Chromium that the image brings, once its release is out. It is pinned to Chromium 156.0.8078.159, of the Extended Stable line,
+MX Browser in the place of the Chromium that the image brings. It is pinned to Chromium 156.0.8078.159, of the Extended Stable line,
 which gets security fixes:
 
 ```sh
